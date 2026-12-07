@@ -1,7 +1,7 @@
 {
   "account": "@gorillalabroma",
   "timezone": "Europe/Rome",
-  "status": "in attesa di ok di Andrea: nulla è programmato",
+  "status": "primi 4 programmati su Buffer il 07/12; gli altri in attesa di posti liberi",
   "posts": [
     {
       "date": "2026-12-09",
@@ -10,7 +10,7 @@
       "title": "Ti serve un sensore?",
       "caption": "Ti serve un sensore?\nTemperatura, umidità, presenza, distanza, qualità dell'aria, vibrazioni: scegliamo il sensore giusto, scriviamo il firmware e lo chiudiamo in una scocca stampata su misura.\nTi consegniamo un oggetto che si accende, non un kit da montare.\nScrivici in DM cosa deve misurare e dove andrà.",
       "hashtags": "#sensori #esp32 #prototipazione #stampa3d #roma",
-      "scheduled": false
+      "scheduled": true
     },
     {
       "date": "2026-12-11",
@@ -19,7 +19,7 @@
       "title": "Vuoi un collega che ti saluti ogni mattina?",
       "caption": "Vuoi un collega che ti saluti ogni mattina?\nÈ un compagno da scrivania: un ESP32, uno schermo a colori con una faccina e una scocca stampata su misura, nel colore che vuoi.\nTi saluta, ti fa l'occhiolino, ti mostra l'ora, il meteo o le notifiche.\nÈ anche un regalo di Natale (e aziendale) che nessuno ha già.\nScrivici in DM e lo progettiamo con te.",
       "hashtags": "#esp32 #desksetup #regaloaziendale #stampa3d #roma",
-      "scheduled": false
+      "scheduled": true
     },
     {
       "date": "2026-12-12",
@@ -28,7 +28,7 @@
       "title": "Quest'anno regala un amico da scrivania.",
       "caption": "Quest'anno regala un amico da scrivania.\nTi saluta ogni mattina, ti fa l'occhiolino e ti mostra l'ora, il meteo o un messaggio scritto da te.\nScegli il colore della scocca e la faccina: dentro c'è un ESP32-C6 con display a colori integrato, la scocca la stampiamo noi a Roma.\nPer riceverlo prima di Natale scrivici in DM: ne facciamo pochi, uno per uno.",
       "hashtags": "#regalodinatale #natale2026 #esp32 #stampa3d #roma",
-      "scheduled": false
+      "scheduled": true
     },
     {
       "date": "2026-12-14",
@@ -37,7 +37,7 @@
       "title": "Hai un file e nessuna stampante?",
       "caption": "Hai un file e nessuna stampante?\nMandaci il tuo STL: lo stampiamo a Roma in PLA, PETG, ABS, ASA o TPU, e scegliamo con te il materiale giusto per l'uso.\nPezzi di ricambio, supporti, scocche, prototipi, anche in piccole serie.\nScrivici in DM o dal link in bio.",
       "hashtags": "#stampa3d #stampa3droma #maker #ricambi #roma",
-      "scheduled": false
+      "scheduled": true
     },
     {
       "date": "2026-12-16",
