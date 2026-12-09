@@ -13,6 +13,15 @@
       "scheduled": true
     },
     {
+      "date": "2026-12-09",
+      "time": "18:30",
+      "file": "reels/gorilla-lab_2026-12-17_gps.mp4",
+      "title": "Devi sapere sempre dove si trova?",
+      "caption": "Devi sapere sempre dove si trova? 🦍\nUn mezzo, un'attrezzatura, una cassa che viaggia: con un ESP32 e un modulo GPS registriamo la posizione e te la mandiamo dove ti serve.\nLa scocca è pensata per l'uso vero: urti, pioggia, vibrazioni.\nScrivici in DM cosa vuoi seguire e ogni quanto.",
+      "hashtags": "#gps #esp32 #tracker #iot #roma",
+      "scheduled": true
+    },
+    {
       "date": "2026-12-11",
       "time": "18:30",
       "file": "reels/gorilla-lab_2026-12-11_compagno-scrivania.mp4",
@@ -46,15 +55,6 @@
       "title": "Ultimo giorno per averlo a Natale",
       "caption": "Ultimo giorno per averlo sotto l'albero. 🦍\nIl compagno da scrivania di Gorilla LAB: scocca nel colore che vuoi, faccina personalizzata, ti saluta ogni mattina.\nOrdina in DM entro stasera: lo ritiri a Roma o te lo spediamo entro il 23 dicembre.\nDopo oggi lo prepariamo con calma per gennaio.",
       "hashtags": "#regalodinatale #ultimominuto #esp32 #desksetup #roma",
-      "scheduled": false
-    },
-    {
-      "date": "2026-12-17",
-      "time": "18:30",
-      "file": "reels/gorilla-lab_2026-12-17_gps.mp4",
-      "title": "Devi sapere sempre dove si trova?",
-      "caption": "Devi sapere sempre dove si trova? 🦍\nUn mezzo, un'attrezzatura, una cassa che viaggia: con un ESP32 e un modulo GPS registriamo la posizione e te la mandiamo dove ti serve.\nLa scocca è pensata per l'uso vero: urti, pioggia, vibrazioni.\nScrivici in DM cosa vuoi seguire e ogni quanto.",
-      "hashtags": "#gps #esp32 #tracker #iot #roma",
       "scheduled": false
     },
     {
