@@ -177,10 +177,10 @@
   {
    "date": "2027-01-20",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-01-20_consumi.mp4",
-   "title": "Quanto consuma davvero casa tua?",
-   "caption": "Quanto consuma davvero casa tua? 🦍\nLa bolletta arriva dopo, il consumo succede adesso.\nUna pinza amperometrica sul cavo e un ESP32 misurano quanta corrente passa e la disegnano sul display e sul telefono.\nLa pinza si aggancia senza toccare i fili; l'installazione nel quadro la fa il tuo elettricista.\nScrivici in DM cosa vuoi misurare.",
-   "hashtags": "#energia #consumi #esp32 #domotica #roma",
+   "file": "reels/gorilla-lab_2027-01-20_cisterna.mp4",
+   "title": "Quanta acqua resta nella cisterna?",
+   "caption": "Quanta acqua resta nella cisterna? 🦍\nSalire a guardare dentro la cisterna non serve più.\nUn sensore a ultrasuoni misura la distanza dall'acqua, l'ESP32 la trasforma in litri e te la manda sul telefono, anche da lontano.\nScocca stampata in ASA per stare all'aperto.\nScrivici in DM quanto è grande la tua cisterna.",
+   "hashtags": "#cisterna #acqua #esp32 #iot #roma",
    "scheduled": false
   },
   {
@@ -196,73 +196,73 @@
   {
    "date": "2027-01-25",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-01-25_cisterna.mp4",
-   "title": "Quanta acqua resta nella cisterna?",
-   "caption": "Quanta acqua resta nella cisterna? 🦍\nSalire a guardare dentro la cisterna non serve più.\nUn sensore a ultrasuoni misura la distanza dall'acqua, l'ESP32 la trasforma in litri e te la manda sul telefono, anche da lontano.\nScocca stampata in ASA per stare all'aperto.\nScrivici in DM quanto è grande la tua cisterna.",
-   "hashtags": "#cisterna #acqua #esp32 #iot #roma",
-   "scheduled": false
-  },
-  {
-   "date": "2027-01-27",
-   "time": "18:30",
-   "file": "reels/gorilla-lab_2027-01-27_vibrazioni.mp4",
-   "title": "Il guasto lo vedi prima che arrivi?",
-   "caption": "Il guasto lo vedi prima che arrivi? 🦍\nUn motore che sta per rompersi vibra in modo diverso, settimane prima.\nUn accelerometro e un ESP32 ascoltano la macchina e ti avvisano quando la vibrazione esce dal normale.\nScocca robusta stampata in PETG, fissaggio su misura.\nScrivici in DM che macchina vuoi controllare.",
-   "hashtags": "#manutenzione #industria #esp32 #sensori #roma",
-   "scheduled": false
-  },
-  {
-   "date": "2027-01-29",
-   "time": "18:30",
-   "file": "reels/gorilla-lab_2027-01-29_frigo.mp4",
+   "file": "reels/gorilla-lab_2027-01-25_frigo.mp4",
    "title": "Il tuo frigo tiene davvero la temperatura?",
    "caption": "Il tuo frigo tiene davvero la temperatura? 🦍\nPer farmaci, campioni e alimenti la temperatura va provata, non supposta.\nUna sonda e un ESP32 registrano la temperatura giorno e notte, ti avvisano se esce dai limiti e salvano tutto in un file.\nPer frigo, freezer, armadi e laboratori.\nScrivici in DM cosa devi conservare.",
    "hashtags": "#datalogger #laboratorio #esp32 #haccp #roma",
    "scheduled": false
   },
   {
-   "date": "2027-02-01",
+   "date": "2027-01-27",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-01_posta.mp4",
+   "file": "reels/gorilla-lab_2027-01-27_posta.mp4",
    "title": "È arrivata la posta?",
    "caption": "È arrivata la posta? 🦍\nScendere per niente a controllare la cassetta: finito.\nUn sensore magnetico sullo sportello e un ESP32 a basso consumo ti mandano una notifica appena arriva qualcosa.\nScocca piccola stampata su misura per la tua cassetta, a batteria.\nScrivici in DM.",
    "hashtags": "#casa #esp32 #iot #domotica #roma",
    "scheduled": false
   },
   {
-   "date": "2027-02-03",
+   "date": "2027-01-29",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-03_rumore.mp4",
+   "file": "reels/gorilla-lab_2027-01-29_rumore.mp4",
    "title": "Quanto rumore c'è davvero?",
    "caption": "Quanto rumore c'è davvero? 🦍\nNei locali, negli open space e nelle aule il rumore cresce senza che nessuno se ne accorga.\nUn microfono calibrato e un ESP32 misurano i decibel e li mostrano con barre luminose, e se vuoi salvano lo storico.\nScocca stampata su misura per stare a muro o sul bancone.\nScrivici in DM dove serve.",
    "hashtags": "#rumore #esp32 #sensori #ufficio #roma",
    "scheduled": false
   },
   {
-   "date": "2027-02-05",
+   "date": "2027-02-01",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-05_cancello.mp4",
+   "file": "reels/gorilla-lab_2027-02-01_cancello.mp4",
    "title": "Apri il cancello dal telefono?",
    "caption": "Apri il cancello dal telefono? 🦍\nTelecomandi che si perdono, copie che costano: basta.\nUn ESP32 con relè si collega al tuo automatismo e ti fa aprire dal telefono, anche a chi vuoi tu, per il tempo che vuoi tu.\nIl collegamento lo fa il tuo installatore; noi progettiamo elettronica, firmware e scocca.\nScrivici in DM che cancello hai.",
    "hashtags": "#cancello #domotica #esp32 #smarthome #roma",
    "scheduled": false
   },
   {
-   "date": "2027-02-08",
+   "date": "2027-02-03",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-08_termostato.mp4",
+   "file": "reels/gorilla-lab_2027-02-03_termostato.mp4",
    "title": "Un termostato fatto per casa tua?",
    "caption": "Un termostato fatto per casa tua? 🦍\nI termostati del negozio fanno quello che vogliono loro.\nQuesto lo progettiamo con te: display, manopola, programmi dal telefono e la scocca stampata nel colore della parete.\nIl collegamento alla caldaia lo fa il tuo tecnico.\nScrivici in DM.",
    "hashtags": "#termostato #domotica #esp32 #casa #roma",
    "scheduled": false
   },
   {
-   "date": "2027-02-10",
+   "date": "2027-02-05",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-10_lampada.mp4",
+   "file": "reels/gorilla-lab_2027-02-05_lampada.mp4",
    "title": "Una lampada che è solo tua?",
    "caption": "Una lampada che è solo tua? 🦍\nForma, colore, luce: la scegli tu.\nUn anello di LED indirizzabili e un ESP32, sotto un diffusore stampato a strati che rende la luce morbida, e la comandi dal telefono.\nPezzo unico o piccola serie per un locale.\nScrivici in DM forma e colore.",
    "hashtags": "#lampada #design #esp32 #stampa3d #roma",
+   "scheduled": false
+  },
+  {
+   "date": "2027-02-08",
+   "time": "18:30",
+   "file": "reels/gorilla-lab_2027-02-08_mangiatoia.mp4",
+   "title": "Chi dà da mangiare al gatto quando non ci sei?",
+   "caption": "Chi dà da mangiare al gatto quando non ci sei? 🦍\nDue giorni fuori e il gatto mangia lo stesso, alle sue ore.\nUn serbatoio stampato, un motore e un ESP32 dosano le crocchette agli orari che imposti dal telefono, e ti avvisano quando il serbatoio è vuoto.\nScrivici in DM che animale hai.",
+   "hashtags": "#gatti #cani #esp32 #stampa3d #roma",
+   "scheduled": false
+  },
+  {
+   "date": "2027-02-10",
+   "time": "18:30",
+   "file": "reels/gorilla-lab_2027-02-10_orto.mp4",
+   "title": "L'orto si annaffia da solo?",
+   "caption": "L'orto si annaffia da solo? 🦍\nL'acqua giusta, solo quando serve.\nUna sonda di umidità e un ESP32 aprono l'elettrovalvola quando la terra è secca, e da telefono vedi cosa succede.\nScocca stagna stampata in ASA, pensata per stare fuori.\nScrivici in DM quanto è grande il tuo orto.",
+   "hashtags": "#orto #irrigazione #esp32 #giardino #roma",
    "scheduled": false
   },
   {
@@ -277,19 +277,19 @@
   {
    "date": "2027-02-15",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-15_mangiatoia.mp4",
-   "title": "Chi dà da mangiare al gatto quando non ci sei?",
-   "caption": "Chi dà da mangiare al gatto quando non ci sei? 🦍\nDue giorni fuori e il gatto mangia lo stesso, alle sue ore.\nUn serbatoio stampato, un motore e un ESP32 dosano le crocchette agli orari che imposti dal telefono, e ti avvisano quando il serbatoio è vuoto.\nScrivici in DM che animale hai.",
-   "hashtags": "#gatti #cani #esp32 #stampa3d #roma",
+   "file": "reels/gorilla-lab_2027-02-15_spegni-tutto.mp4",
+   "title": "Esci di casa e spegni tutto con un tasto?",
+   "caption": "Esci di casa e spegni tutto con un tasto? 🦍\nUn tasto grande vicino alla porta: lo premi uscendo e si spegne tutto quello che hai scelto.\nUn ESP32 parla con luci, prese e tapparelle di casa, anche con Home Assistant.\nScocca stampata su misura per la tua parete.\nScrivici in DM cosa vuoi spegnere.",
+   "hashtags": "#domotica #homeassistant #esp32 #casa #roma",
    "scheduled": false
   },
   {
    "date": "2027-02-17",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-17_orto.mp4",
-   "title": "L'orto si annaffia da solo?",
-   "caption": "L'orto si annaffia da solo? 🦍\nL'acqua giusta, solo quando serve.\nUna sonda di umidità e un ESP32 aprono l'elettrovalvola quando la terra è secca, e da telefono vedi cosa succede.\nScocca stagna stampata in ASA, pensata per stare fuori.\nScrivici in DM quanto è grande il tuo orto.",
-   "hashtags": "#orto #irrigazione #esp32 #giardino #roma",
+   "file": "reels/gorilla-lab_2027-02-17_follower.mp4",
+   "title": "Vedi crescere i tuoi follower in tempo reale?",
+   "caption": "Vedi crescere i tuoi follower in tempo reale? 🦍\nFollower, vendite del negozio online, iscritti alla newsletter: il numero che conta per te, sempre sulla scrivania.\nUn ESP32 lo legge in Wi-Fi e lo mostra in grande, con una luce quando sale.\nScocca stampata con il tuo logo.\nScrivici in DM cosa vuoi contare.",
+   "hashtags": "#creator #esp32 #desksetup #ecommerce #roma",
    "scheduled": false
   },
   {
@@ -305,100 +305,100 @@
   {
    "date": "2027-02-22",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-22_spegni-tutto.mp4",
-   "title": "Esci di casa e spegni tutto con un tasto?",
-   "caption": "Esci di casa e spegni tutto con un tasto? 🦍\nUn tasto grande vicino alla porta: lo premi uscendo e si spegne tutto quello che hai scelto.\nUn ESP32 parla con luci, prese e tapparelle di casa, anche con Home Assistant.\nScocca stampata su misura per la tua parete.\nScrivici in DM cosa vuoi spegnere.",
-   "hashtags": "#domotica #homeassistant #esp32 #casa #roma",
-   "scheduled": false
-  },
-  {
-   "date": "2027-02-24",
-   "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-24_follower.mp4",
-   "title": "Vedi crescere i tuoi follower in tempo reale?",
-   "caption": "Vedi crescere i tuoi follower in tempo reale? 🦍\nFollower, vendite del negozio online, iscritti alla newsletter: il numero che conta per te, sempre sulla scrivania.\nUn ESP32 lo legge in Wi-Fi e lo mostra in grande, con una luce quando sale.\nScocca stampata con il tuo logo.\nScrivici in DM cosa vuoi contare.",
-   "hashtags": "#creator #esp32 #desksetup #ecommerce #roma",
-   "scheduled": false
-  },
-  {
-   "date": "2027-02-26",
-   "time": "18:30",
-   "file": "reels/gorilla-lab_2027-02-26_pomodoro.mp4",
+   "file": "reels/gorilla-lab_2027-02-22_pomodoro.mp4",
    "title": "Ti serve un timer per concentrarti?",
    "caption": "Ti serve un timer per concentrarti? 🦍\nVenticinque minuti di lavoro, cinque di pausa, e l'anello di luce ti dice quanto manca senza guardare il telefono.\nManopola per scegliere il tempo, ESP32 dentro, scocca stampata nel colore che vuoi.\nScrivici in DM.",
    "hashtags": "#produttività #pomodoro #esp32 #desksetup #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-01",
+   "date": "2027-02-24",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-01_in-call.mp4",
+   "file": "reels/gorilla-lab_2027-02-24_in-call.mp4",
    "title": "Ti interrompono durante le call?",
    "caption": "Ti interrompono durante le call? 🦍\nLa porta chiusa non basta: c'è sempre qualcuno che entra a metà riunione.\nQuesta barra luminosa si accende da sola quando parte la call, perché un ESP32 la sente dal computer.\nScocca stampata da appendere fuori dalla porta.\nScrivici in DM.",
    "hashtags": "#smartworking #ufficio #esp32 #desksetup #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-03",
+   "date": "2027-02-26",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-03_e-ink.mp4",
+   "file": "reels/gorilla-lab_2027-02-26_e-ink.mp4",
    "title": "Un calendario sempre acceso che non consuma?",
    "caption": "Un calendario sempre acceso che non consuma? 🦍\nL'e-ink consuma solo quando cambia: resta acceso tutto il giorno e la batteria dura settimane.\nCi mettiamo il tuo calendario, il meteo, i turni del negozio o il menu del giorno, con un ESP32 che si aggiorna da solo.\nScrivici in DM cosa deve mostrare.",
    "hashtags": "#eink #esp32 #calendario #ufficio #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-05",
+   "date": "2027-03-01",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-05_macropad.mp4",
+   "file": "reels/gorilla-lab_2027-03-01_macropad.mp4",
    "title": "Le tue scorciatoie in un tasto?",
    "caption": "Le tue scorciatoie in un tasto? 🦍\nCopia, incolla, taglia la clip, muta il microfono: ogni tasto fa quello che vuoi tu.\nTastierina programmabile con tasti meccanici e manopola, scocca stampata e firmware su misura per i tuoi programmi.\nScrivici in DM che programmi usi.",
    "hashtags": "#macropad #tastiera #desksetup #streaming #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-08",
+   "date": "2027-03-03",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-08_supporto.mp4",
+   "file": "reels/gorilla-lab_2027-03-03_supporto.mp4",
    "title": "Le cuffie hanno un posto sulla scrivania?",
    "caption": "Le cuffie hanno un posto sulla scrivania? 🦍\nCuffie, telefono, cavi: ognuno al suo posto, nel colore della tua scrivania.\nDisegniamo il supporto sulle misure vere dei tuoi oggetti e lo stampiamo in PETG o PLA, anche con il tuo logo.\nMandaci in DM una foto della scrivania.",
    "hashtags": "#desksetup #stampa3d #organizzazione #design #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-10",
+   "date": "2027-03-05",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-10_robottino.mp4",
+   "file": "reels/gorilla-lab_2027-03-05_robottino.mp4",
    "title": "Un robot per la tua classe?",
    "caption": "Un robot per la tua classe? 🦍\nUn robottino da montare e programmare in classe: ruote, sensore di distanza, luci e un ESP32 che si programma a blocchi o in Python.\nScocca stampata robusta, pezzi di ricambio sempre disponibili.\nPer scuole, corsi e laboratori di coding.\nScrivici in DM per la tua scuola.",
    "hashtags": "#robotica #scuola #coding #esp32 #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-12",
+   "date": "2027-03-08",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-12_timelapse.mp4",
+   "file": "reels/gorilla-lab_2027-03-08_timelapse.mp4",
    "title": "Vuoi timelapse che si muovono da soli?",
    "caption": "Vuoi timelapse che si muovono da soli? 🦍\nTimelapse con movimento lento e regolare, senza stare dietro alla camera.\nDue motori e un ESP32 girano la testa sugli assi orizzontale e verticale, con i movimenti che imposti dal telefono.\nScrivici in DM che camera o telefono usi.",
    "hashtags": "#timelapse #videomaker #fotografia #esp32 #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-15",
+   "date": "2027-03-10",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-15_slider.mp4",
+   "file": "reels/gorilla-lab_2027-03-10_slider.mp4",
    "title": "Ti serve un movimento di camera fluido?",
    "caption": "Ti serve un movimento di camera fluido? 🦍\nLe riprese di prodotto vengono meglio quando la camera si muove piano e sempre uguale.\nCarrello stampato, binario in alluminio, motore e ESP32: imposti corsa e velocità dal telefono.\nLungo quanto ti serve.\nScrivici in DM quanto lungo lo vuoi.",
    "hashtags": "#videomaker #slider #fotografia #esp32 #roma",
    "scheduled": false
   },
   {
-   "date": "2027-03-17",
+   "date": "2027-03-12",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-17_distributore.mp4",
+   "file": "reels/gorilla-lab_2027-03-12_distributore.mp4",
    "title": "Una pillola all'ora giusta, sempre?",
    "caption": "Una pillola all'ora giusta, sempre? 🦍\nPillole, integratori, snack: escono all'ora giusta e il telefono ti avvisa.\nUn serbatoio stampato, un motore e un ESP32 dosano una porzione alla volta e registrano quando è stata presa.\nScrivici in DM.",
    "hashtags": "#salute #esp32 #stampa3d #domotica #roma",
+   "scheduled": false
+  },
+  {
+   "date": "2027-03-15",
+   "time": "18:30",
+   "file": "reels/gorilla-lab_2027-03-15_plotter.mp4",
+   "title": "Una macchina che disegna da sola?",
+   "caption": "Una macchina che disegna da sola? 🦍\nBiglietti, cartoline, firme, decorazioni: la penna disegna da sola quello che le mandi dal computer.\nStruttura stampata, motori, ESP32 e penna intercambiabile.\nPer negozi, eventi, laboratori creativi e scuole.\nScrivici in DM.",
+   "hashtags": "#plotter #maker #stampa3d #esp32 #roma",
+   "scheduled": false
+  },
+  {
+   "date": "2027-03-17",
+   "time": "18:30",
+   "file": "reels/gorilla-lab_2027-03-17_banco-prova.mp4",
+   "title": "Ti serve un banco di prova?",
+   "caption": "Ti serve un banco di prova? 🦍\nPer tesi, laboratori e startup: un banco che misura forza, temperatura, corrente o quello che ti serve, e salva tutto in un file pronto per l'analisi.\nElettronica, firmware e scocca progettati insieme, con la documentazione completa.\nScrivici in DM cosa devi provare.",
+   "hashtags": "#laboratorio #ricerca #università #esp32 #roma",
    "scheduled": false
   },
   {
@@ -414,19 +414,19 @@
   {
    "date": "2027-03-22",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-22_plotter.mp4",
-   "title": "Una macchina che disegna da sola?",
-   "caption": "Una macchina che disegna da sola? 🦍\nBiglietti, cartoline, firme, decorazioni: la penna disegna da sola quello che le mandi dal computer.\nStruttura stampata, motori, ESP32 e penna intercambiabile.\nPer negozi, eventi, laboratori creativi e scuole.\nScrivici in DM.",
-   "hashtags": "#plotter #maker #stampa3d #esp32 #roma",
+   "file": "reels/gorilla-lab_2027-03-22_attrezzi-lab.mp4",
+   "title": "Ti serve un pezzo che non esiste?",
+   "caption": "Ti serve un pezzo che non esiste? 🦍\nUn supporto per il sensore, un adattatore tra due strumenti, una pinza della misura giusta: nei laboratori serve sempre il pezzo che non si trova.\nLo disegniamo sullo schizzo e lo stampiamo in PETG o ASA, anche in giornata.\nMandaci in DM uno schizzo.",
+   "hashtags": "#laboratorio #università #stampa3d #ricerca #roma",
    "scheduled": false
   },
   {
    "date": "2027-03-24",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-24_banco-prova.mp4",
-   "title": "Ti serve un banco di prova?",
-   "caption": "Ti serve un banco di prova? 🦍\nPer tesi, laboratori e startup: un banco che misura forza, temperatura, corrente o quello che ti serve, e salva tutto in un file pronto per l'analisi.\nElettronica, firmware e scocca progettati insieme, con la documentazione completa.\nScrivici in DM cosa devi provare.",
-   "hashtags": "#laboratorio #ricerca #università #esp32 #roma",
+   "file": "reels/gorilla-lab_2027-03-24_pitch.mp4",
+   "title": "Al tuo pitch manca qualcosa da toccare?",
+   "caption": "Al tuo pitch manca qualcosa da toccare? 🦍\nUna slide la dimenticano, un oggetto che si accende in mano no.\nCostruiamo il dimostratore della tua idea: scocca stampata, elettronica e firmware, pronto per la demo e con la documentazione per la rendicontazione del bando.\nRaccontaci in DM la tua startup.",
+   "hashtags": "#startup #pitch #prototipo #hardware #roma",
    "scheduled": false
   },
   {
@@ -441,91 +441,64 @@
   {
    "date": "2027-03-29",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-29_attrezzi-lab.mp4",
-   "title": "Ti serve un pezzo che non esiste?",
-   "caption": "Ti serve un pezzo che non esiste? 🦍\nUn supporto per il sensore, un adattatore tra due strumenti, una pinza della misura giusta: nei laboratori serve sempre il pezzo che non si trova.\nLo disegniamo sullo schizzo e lo stampiamo in PETG o ASA, anche in giornata.\nMandaci in DM uno schizzo.",
-   "hashtags": "#laboratorio #università #stampa3d #ricerca #roma",
-   "scheduled": false
-  },
-  {
-   "date": "2027-03-31",
-   "time": "18:30",
-   "file": "reels/gorilla-lab_2027-03-31_pitch.mp4",
-   "title": "Al tuo pitch manca qualcosa da toccare?",
-   "caption": "Al tuo pitch manca qualcosa da toccare? 🦍\nUna slide la dimenticano, un oggetto che si accende in mano no.\nCostruiamo il dimostratore della tua idea: scocca stampata, elettronica e firmware, pronto per la demo e con la documentazione per la rendicontazione del bando.\nRaccontaci in DM la tua startup.",
-   "hashtags": "#startup #pitch #prototipo #hardware #roma",
-   "scheduled": false
-  },
-  {
-   "date": "2027-04-02",
-   "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-02_escape-room.mp4",
+   "file": "reels/gorilla-lab_2027-03-29_escape-room.mp4",
    "title": "Un enigma che si apre solo con il codice giusto?",
    "caption": "Un enigma che si apre solo con il codice giusto? 🦍\nIl codice giusto e il cassetto si apre.\nProgettiamo enigmi elettronici robusti per escape room: tastierini, sensori, luci e serrature magnetiche che si aprono anche senza corrente.\nCopie a costo ridotto per tutte le tue stanze.\nScrivici in DM la tua stanza.",
    "hashtags": "#escaperoom #escaperoomroma #esp32 #enigmi #roma",
    "scheduled": false
   },
   {
-   "date": "2027-04-05",
+   "date": "2027-03-31",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-05_quiz.mp4",
+   "file": "reels/gorilla-lab_2027-03-31_quiz.mp4",
    "title": "Chi preme per primo?",
    "caption": "Chi preme per primo? 🦍\nTre pulsanti grandi, una luce per chi preme per primo, il punteggio sullo schermo.\nPer quiz, feste, eventi aziendali e giochi a premi; i colori li scegli tu.\nScrivici in DM per il tuo evento.",
    "hashtags": "#quiz #eventi #giochi #esp32 #roma",
    "scheduled": false
   },
   {
-   "date": "2027-04-07",
+   "date": "2027-04-02",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-07_materiali.mp4",
+   "file": "reels/gorilla-lab_2027-04-02_materiali.mp4",
    "title": "PLA, PETG o TPU?",
    "caption": "PLA, PETG o TPU? 🦍\nIl PLA è preciso e bello, ma al sole si deforma.\nIl PETG resiste a urti e calore, l'ASA anche all'esterno, il TPU è morbido e si piega.\nTi consigliamo noi il materiale giusto per il tuo pezzo, prima di stamparlo.\nScrivici in DM.",
    "hashtags": "#stampa3d #materiali #pla #petg #roma",
    "scheduled": false
   },
   {
-   "date": "2027-04-09",
+   "date": "2027-04-05",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-09_incastri.mp4",
+   "file": "reels/gorilla-lab_2027-04-05_incastri.mp4",
    "title": "Una scocca che si chiude senza viti?",
    "caption": "Una scocca che si chiude senza viti? 🦍\nClick, e la scocca è chiusa.\nProgettiamo incastri a scatto sulle tolleranze vere della nostra stampante, così si aprono e si chiudono cento volte senza rompersi.\nMeno viti, montaggio più veloce, pezzi più puliti.\nScrivici in DM.",
    "hashtags": "#stampa3d #design #prototipazione #maker #roma",
    "scheduled": false
   },
   {
-   "date": "2027-04-12",
+   "date": "2027-04-07",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-12_ricambi-bici.mp4",
+   "file": "reels/gorilla-lab_2027-04-07_ricambi-bici.mp4",
    "title": "Ti serve un ricambio per bici, moto o auto?",
    "caption": "Ti serve un ricambio per bici, moto o auto? 🦍\nUna staffa rotta, una clip che non si trova, un supporto per il telefono sul manubrio.\nLo ridisegniamo dalle misure del pezzo e lo stampiamo in PETG, ASA o nylon tramite partner, a seconda di dove va montato.\nMandaci in DM una foto con le misure.",
    "hashtags": "#bici #moto #ricambi #stampa3d #roma",
    "scheduled": false
   },
   {
-   "date": "2027-04-14",
+   "date": "2027-04-09",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-14_organizer.mp4",
+   "file": "reels/gorilla-lab_2027-04-09_organizer.mp4",
    "title": "I tuoi attrezzi hanno ognuno il suo posto?",
    "caption": "I tuoi attrezzi hanno ognuno il suo posto? 🦍\nInserti per i cassetti con la sagoma di ogni attrezzo: vedi subito cosa manca.\nLi disegniamo sulle misure vere dei tuoi attrezzi e dei tuoi cassetti, e li stampiamo in PLA o PETG.\nMandaci in DM le misure.",
    "hashtags": "#organizzazione #attrezzi #stampa3d #officina #roma",
    "scheduled": false
   },
   {
-   "date": "2027-04-16",
+   "date": "2027-04-12",
    "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-16_gadget.mp4",
+   "file": "reels/gorilla-lab_2027-04-12_gadget.mp4",
    "title": "Gadget aziendali che la gente tiene davvero?",
    "caption": "Gadget aziendali che la gente tiene davvero? 🦍\nLe penne con il logo finiscono in un cassetto; un oggetto utile resta sulla scrivania.\nStampiamo gadget su misura con il tuo logo: portachiavi, supporti per telefono, organizer, anche in piccole serie.\nMandaci il logo in DM.",
    "hashtags": "#gadget #aziende #stampa3d #brand #roma",
-   "scheduled": false
-  },
-  {
-   "date": "2027-04-19",
-   "time": "18:30",
-   "file": "reels/gorilla-lab_2027-04-19_tracker-chiavi.mp4",
-   "title": "Non trovi mai le chiavi?",
-   "caption": "Non trovi mai le chiavi? 🦍\nLe chiavi, lo zaino, la valigia: sai dove sono, sempre.\nUn localizzatore sottile con ESP32 in una scocca stampata su misura, con un avviso quando ti allontani troppo.\nScrivici in DM cosa vuoi ritrovare.",
-   "hashtags": "#localizzatore #esp32 #gadget #stampa3d #roma",
    "scheduled": false
   }
  ]
