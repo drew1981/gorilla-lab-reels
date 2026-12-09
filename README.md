@@ -11,5 +11,5 @@ gli MP4 in `reels/` stanno su GitHub e Buffer li prende dall'indirizzo raw
 - Regole: niente foto del laboratorio, niente strumenti musicali (quelli sono di wired.velvet), massimo 5 hashtag.
 - Nulla si programma senza l'ok di Andrea.
 
-Nota sul calendario: mercoledì 16 dicembre esce il Reel di Natale «Ultimo giorno»; il Reel GPS previsto quel giorno
-è spostato a giovedì 17.
+Nota sul calendario: il Reel GPS è stato anticipato a mercoledì 9 dicembre alle 18:30, su richiesta di Andrea
+(il file mantiene il nome con la data 17). Mercoledì 16 esce il Reel di Natale «Ultimo giorno».
