@@ -73,7 +73,7 @@
    "title": "Vuoi accendere casa dal telefono?",
    "caption": "Vuoi accendere casa dal telefono? 🦍\nLuci, tapparelle, irrigazione: con un ESP32 e qualche relè le comandi dal telefono o da un pannello a parete, in una scocca su misura che sta bene dove la metti.\nNoi progettiamo elettronica, firmware e scocca; il collegamento all'impianto lo fa il tuo elettricista.\nScrivici in DM cosa vuoi comandare.",
    "hashtags": "#domotica #esp32 #smarthome #casaintelligente #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2026-12-21",
@@ -82,7 +82,7 @@
    "title": "Ti serve una mano in più?",
    "caption": "Ti serve una mano in più? 🦍\nUn mini braccio robotico a 4 assi, con utensili che si cambiano in un attimo: pinza, ventosa, penna, telecamera.\nPer demo, banchi di prova, laboratori e didattica, progettato sulla misura del tuo banco.\nScrivici in DM cosa deve prendere, spostare o disegnare.",
    "hashtags": "#robotica #bracciorobotico #arduino #stampa3d #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2026-12-23",
@@ -91,7 +91,7 @@
    "title": "Ti serve un pezzo che non trovi più?",
    "caption": "Ti serve un pezzo che non si trova più? 🦍\nUn ingranaggio, una manopola, una clip, un supporto fuori produzione: mandaci una foto con le misure, oppure il pezzo rotto. Lo ridisegniamo in CAD e lo stampiamo in PETG, ASA o TPU.\nTi restano anche i file, per ristamparlo quando serve.\nScrivici in DM.",
    "hashtags": "#stampa3d #ricambi #cad #riparare #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2026-12-28",
