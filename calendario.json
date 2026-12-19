@@ -118,7 +118,7 @@
    "title": "Cosa accendiamo per te nel 2027?",
    "caption": "Cosa accendiamo per te nel 2027? 🦍\nIn questo primo mese ti abbiamo mostrato sensori, localizzatori GPS, domotica, un braccio robotico, pannelli di controllo e compagni da scrivania.\nNascono tutti allo stesso modo: scocca, elettronica e firmware progettati insieme, a Roma.\nScrivici in DM la tua idea per il nuovo anno.",
    "hashtags": "#prototipazione #esp32 #stampa3d #maker #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2027-01-04",
@@ -127,7 +127,7 @@
    "title": "Hai un'idea che deve accendersi?",
    "caption": "Hai un'idea che deve accendersi? 🦍\nPer una startup, un bando, una tesi o solo per te: partiamo da due righe di descrizione e arriviamo a un oggetto che funziona, con scocca stampata, elettronica e firmware progettati insieme.\nAlla fine ti consegniamo il prototipo e tutti i file.\nRaccontaci l'idea in DM.",
    "hashtags": "#startup #prototipo #hardware #stampa3d #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2027-01-06",
