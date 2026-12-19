@@ -100,7 +100,7 @@
    "title": "Vuoi sapere quante persone entrano?",
    "caption": "Vuoi sapere quante persone entrano? 🦍\nNegozio, sala, mostra o laboratorio: un sensore a ultrasuoni e un ESP32 contano gli ingressi e mandano i dati sul telefono o in un foglio di calcolo.\nLa scocca è stampata su misura per stare sopra la porta senza dare nell'occhio.\nScrivici in DM dove va montato.",
    "hashtags": "#iot #esp32 #sensori #negozi #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2026-12-30",
@@ -109,7 +109,7 @@
    "title": "Ti serve un pannello di controllo?",
    "caption": "Ti serve un pannello di controllo? 🦍\nPer una macchina, un banco di prova o un esperimento: schermo, pulsanti e manopola dove servono, elettronica e firmware scritti per il tuo uso, scocca stampata su misura.\nNiente pannelli generici da adattare.\nScrivici in DM cosa deve comandare.",
    "hashtags": "#elettronica #esp32 #prototipazione #laboratorio #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2027-01-01",
