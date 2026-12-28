@@ -103,6 +103,15 @@
    "scheduled": true
   },
   {
+   "date": "2026-12-28",
+   "time": "18:30",
+   "file": "reels/gorilla-lab_2026-12-28_gorilla-bla.mp4",
+   "title": "Ciao, sono Gorilla BLA.",
+   "caption": "Ciao, sono Gorilla BLA. 🦍\nSono un'AI con cui parli a voce: chiedimi anche cose complesse, ti rispondo.\nRegistro una conversazione, la salvo su SD e l'AI te la riassume: punti chiave, decisioni prese, cose da fare.\nEsci? Mi colleghi allo smartphone e vengo con te.\nL'AI è gratis: ti diamo le istruzioni per agganciarmi ai piani gratuiti di Groq e Google.\nE poi ora, meteo, notizie, musica, timer Focus e una faccia per tutto.\nMi vuoi sulla tua scrivania? Scrivici in DM.",
+   "hashtags": "#esp32 #intelligenzaartificiale #eink #desksetup #roma",
+   "scheduled": true
+  },
+  {
    "date": "2026-12-30",
    "time": "18:30",
    "file": "reels/gorilla-lab_2026-12-30_pannello-controllo.mp4",
