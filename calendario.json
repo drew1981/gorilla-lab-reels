@@ -103,6 +103,15 @@
    "scheduled": true
   },
   {
+   "date": "2026-12-29",
+   "time": "10:00",
+   "file": "reels/gorilla-lab_2026-12-29_echo-dot.mp4",
+   "title": "Hai un vecchio Echo Dot?",
+   "caption": "Hai un vecchio Echo Dot nel cassetto? 🦍\nNon buttarlo: togliamo Alexa e lo colleghiamo a Home Assistant, senza passare dal cloud di Amazon.\nTu parli e la casa fa: luci, riscaldamento, allarme. I nostri sensori lo avvisano se perde la lavatrice, e il braccio robot ti passa il cacciavite.\nOgni pezzo lo progettiamo su misura, a Roma.\nNon tutti i modelli sono compatibili: scrivici in DM quale hai e cosa vuoi comandare a voce.\nBasato sul progetto open source echo-dot-assist di Gamer92000. Non affiliato ad Amazon o Home Assistant.",
+   "hashtags": "#homeassistant #domotica #esp32 #robotica #roma",
+   "scheduled": true
+  },
+  {
    "date": "2026-12-30",
    "time": "18:30",
    "file": "reels/gorilla-lab_2026-12-30_pannello-controllo.mp4",
