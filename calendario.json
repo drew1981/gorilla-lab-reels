@@ -136,7 +136,7 @@
    "title": "La tua scheda ha bisogno di una casa?",
    "caption": "La tua scheda ha bisogno di una casa? 🦍\nRaspberry Pi, Arduino, ESP32 o una scheda tua: progettiamo la scocca intorno alle prese, ai fori di fissaggio e al calore, e la stampiamo in PETG o ASA.\nCosì il progetto esce dal banco e va nel mondo.\nScrivici in DM che scheda usi.",
    "hashtags": "#raspberrypi #arduino #esp32 #stampa3d #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2027-01-08",
@@ -145,7 +145,7 @@
    "title": "Lunedì in ufficio? Portati un amico.",
    "caption": "Lunedì in ufficio? Portati un amico. 🦍\nIl compagno da scrivania di Gorilla LAB ti saluta quando arrivi, ti fa l'occhiolino e ti mostra l'ora, il meteo o le notifiche.\nDentro c'è un ESP32-C6 con display a colori integrato; la scocca la stampiamo noi, nel colore che vuoi.\nScrivici in DM e lo progettiamo con te.",
    "hashtags": "#esp32 #desksetup #ufficio #stampa3d #roma",
-   "scheduled": false
+   "scheduled": true
   },
   {
    "date": "2027-01-11",
